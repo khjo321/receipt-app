@@ -1,0 +1,11 @@
+# Google Cloud Service Account Key
+receipt-app-vision-key.json
+
+# 파이썬 가상 환경 (있다면)
+.venv/
+venv/
+
+# 캐시 파일 등 (추가하면 좋음)
+__pycache__/
+*.pyc
+.DS_Store # macOS 사용자용

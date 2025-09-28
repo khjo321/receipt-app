@@ -6,7 +6,7 @@ from google.cloud import vision
 # -----------------
 # 다운로드한 JSON 키 파일의 이름을 입력하세요.
 # 파일은 read_receipt.py와 같은 폴더에 있어야 합니다.
-os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = 'my-receipt-app-key.json'
+os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = 'receipt-app-service-key.json'
 
 # -----------------
 # 2. 이미지 파일 경로 설정

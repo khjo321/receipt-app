@@ -48,7 +48,7 @@ prompt = f"""
 # -----------------
 # 4. 제미나이 모델에 요청 보내기
 # -----------------
-model = genai.GenerativeModel('models/gemini-1.5-pro-latest') 
+model = genai.GenerativeModel('models/gemini-2.5-pro') 
 
 try:
     response = model.generate_content(prompt)

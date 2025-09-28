@@ -12,7 +12,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # 환경 변수로 서비스 계정 키 파일 위치를 지정
-ENV GOOGLE_APPLICATION_CREDENTIALS=/app/receipt-app-vision-key.json
+# ENV GOOGLE_APPLICATION_CREDENTIALS=/app/receipt-app-vision-key.json
 
 # 컨테이너가 8080번 포트를 사용한다고 선언
 EXPOSE 8080

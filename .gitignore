@@ -1,5 +1,6 @@
 # Google Cloud Service Account Key
 receipt-app-vision-key.json
+receipt-app-service-key.json
 
 # 파이썬 가상 환경 (있다면)
 .venv/
